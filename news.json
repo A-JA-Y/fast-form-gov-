@@ -1,55 +1,146 @@
 {
-  "updatedAt": "2026-12-05T10:47:45.575Z",
+  "updatedAt": "2026-12-06T10:27:43.692Z",
   "source": "Google News RSS (India edition)",
   "items": [
-    {
-      "title": "RBI invites applications for 40 Grade A officer posts",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRWRWWFRKMktEcU1ROHRJMzNZWVUxQXh5OC1BTGR0X2JOWFFCejFGZ0RPSjJlZEpvcUwyc3owTmZfV21OLVhzbmhnbFhHQU9od09vTm5ZRlpEdTJPMkl3NHZfNnhHcVBJVi1IMm5xQWhqYTlDclpxUjA5aXY5a1pWYWtR?oc=5",
-      "source": "Hyderabad Mail",
-      "date": "2026-12-05T09:55:16.000Z",
-      "category": "banking"
-    },
-    {
-      "title": "UPSC CDS NDA 2027 Notification Released: Apply Online Begins, Exam on April 11; Check Last Date and Details",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVXF1OXZZSjNtX0JvVlZtZ1QwakpXQ28wVlZLRmtGbXFJdV9PMHp6bmVFcW1MRVhRUVRUdEhDQUtNMVhHa05vaUNWUFJzdDlJWF9zWGw2YzRZN3dGQTJJU01DUzNkaXdqWkQtRS1EcXhJQ1dwaUNlZ2xtSGlLeW95UjlkZTd5RVFQa0RjQjN3?oc=5",
-      "source": "theopenpress.in",
-      "date": "2026-12-05T09:42:56.000Z",
-      "category": "upsc"
-    },
     {
       "title": "RBI Grade A Recruitment 2026 Notification Out, Download Official PDF, Apply Online Starts For 40 Posts",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1BaVcyOTkwTG1vUVBXWFNEMXJ3ZGE1dVVRaTk0aVdFelhiODRSNlZxbHE1SlFpTUQzODF2bklGNVlqVHQ2SlRnZkVCZHQzY0lnaGZYQWliNGg3OWlHNkZiME5ELW9TLWdacXh2enZrWllkUDlFVUtZUA?oc=5",
       "source": "Adda247",
-      "date": "2026-12-05T09:29:18.000Z",
+      "date": "2026-12-06T09:35:43.000Z",
       "category": "ssc"
-    },
-    {
-      "title": "KEA Principal Exam Date 2026 Out for 247 Vacancies",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fQlJJR1kybkxvRmtQeFM1cTNuRmw5d0JjYW43a3VpaW9aM2F4WEVfc2hYam1KVWp6MVpUaExGNTN0TGw3QXA3UGNZekRPcm1lRjk1RkVCVGx2SGFMMFh0dzlBZXQ2ckZfTjk4bHl3bWg0UWdJbEh0aEFPaURzeHM?oc=5",
-      "source": "Adda247",
-      "date": "2026-12-05T09:27:09.000Z",
-      "category": "entrance"
     },
     {
       "title": "MP Police Constable Admit Card 2026 Out, Download Link Active For MPESB Hall Ticket at esb.mp.gov.in",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5NUFNvV0tURU8yQzE2X0k1VnFOWXcyaDVNVmRnVW54OV9KdF9JelpWejV1cW4xdlNUNDhhOWE0bm1EbE1qWVk4MjV0MzN1NWVDSkEzb25DcllhZnpwY0RXMU5Gck51TUpqemRrYnJmdWRPd3hIaHRfeA?oc=5",
       "source": "Adda247",
-      "date": "2026-12-05T09:19:15.000Z",
+      "date": "2026-12-06T09:31:44.000Z",
       "category": "defence"
+    },
+    {
+      "title": "RRC NR Apprentice Recruitment 2026 Out, Apply Online for 4651 Posts",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQm40TzRhSVpwRldpVWxCU3VWSS1NSXlTeG13QVByczdUZVh6Tmt0aFptVG1CUnItRVNRa1pXS1dJOFBPZFo3dTR2YnBkVjdWQ2ZkSmlGb0phYWtkZy1DMG1QRFlya2ZubTZ1QXBGb0FfdWNFc1J3UUhac2NyUVBleg?oc=5",
+      "source": "Adda247",
+      "date": "2026-12-06T09:00:23.000Z",
+      "category": "railway"
+    },
+    {
+      "title": "Assam Rifles Recruitment 2026 Out, Apply Online for 354 Technical & Tradesman Posts",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB5bmZYMTRMeFduaUtNb2Ewb0FoZGhfekpoSHh6cVdyXzlwY0hmc2RKV1hJRGNkdnRUMWZ0b3lHamR1ZVo5MGRJbm5ZcXA4TGVQM3hDbjZDZ2dFY25UY0NSaEZzZGtOUnpQZUhjMjBiVVc5cXdkUlRFTkJCWQ?oc=5",
+      "source": "Adda247",
+      "date": "2026-12-06T08:51:39.000Z",
+      "category": "ssc"
+    },
+    {
+      "title": "UP Police SI Recruitment 2026 Notification Out For 1,668 SI & Platoon Commander Posts, Apply Online Starts",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0aTZ2TnFfR1o5bTJWSHo3SXVraDZQU0Y1ZjFRaDBSU2w0YW1SSFJvQ3RVRExnbVRqejVlVkxFZzc4TEMwT3NMNGN0QXdEczFtMnEtS0xUam1Rc243aXNUQWpkVFZkOGUwQ3c?oc=5",
+      "source": "Adda247",
+      "date": "2026-12-06T08:36:58.000Z",
+      "category": "defence"
+    },
+    {
+      "title": "GATE 2027 Branch-Wise Exam Date and Shift Timings: Check Schedule",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQy1Ed0xTRXVmdGZCT09qRE1jMUs2VEFXZTk4V2Y5enhFOVhORC15cDNDczdXd1N6SE9MZENSRHMyM1ZSTTlXSVVpblIxOFR4UlZ1VTBiUFlyc05wVE9yM2pfSHN4Tm91dEFBbUdoWXl1c1ROSldyQkUyWmFEX1ZERnlodDRlT0dreXhvS1JlR1pfYWJxRldtVg?oc=5",
+      "source": "Careers360",
+      "date": "2026-12-06T08:20:01.000Z",
+      "category": "entrance"
+    },
+    {
+      "title": "APSRTC Recruitment 2026 Notification, Apply Online for 252 Electrician, Fitter & Other Vacancies",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IQ3FKazVMaTlSakt3SHB6Z1FwUFd2Tkl6U2lsM3ZwSDJOYzlJUkRleTlyOERZUlZzc09qWl95eEV0SHhNQWVNYl9yejdOM2ZjTzRvQjUzM0lUa2xrQWdpMmdYeUoxVXBtSUViZ2ln?oc=5",
+      "source": "Adda247",
+      "date": "2026-12-06T07:38:38.000Z",
+      "category": "ssc"
+    },
+    {
+      "title": "RRB NTPC Graduate Application Status 2026 Out, Check Accepted or Rejected Status of CEN 06/2026",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSFEwNl9IaE5BZmpmNnJnQ1QxMWZYRWxQSkM3T1NSTjFmRTFmMzFUQTVTdW5fRlBPZDI5ZW5ZSlUwTFptWWtzdExpVU9rRVpKaTVRUnYtMWQ0aGppRzk2U0RfZ2pKUE9rMUVLbEtINE4tLTV5QkZBby1JOUxwOWhqb3kwU0RmeE5ZbVR3YnotSHQ?oc=5",
+      "source": "Adda247",
+      "date": "2026-12-06T07:16:36.000Z",
+      "category": "railway"
+    },
+    {
+      "title": "Odisha SSB Lab Assistant Recruitment 2026 Notification Out For 435 Posts, Correction Window Active",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVVl1RnVCY2hPTThRWDBqdjVDQlhlaWtseFRDMnVjc0V1WWRaNDY5MllUcVZiWERQbUx6U0lXRnFCMmFBdGtENWVxaWk5RmJxQVFZMHZhSXl2SzFlQjMtSFBlMC01OGR0ZFJhMnJ3R1ZLRmFIMXE2RDFZY1pyclBnZGpHYm9NQQ?oc=5",
+      "source": "Adda247",
+      "date": "2026-12-06T06:34:28.000Z",
+      "category": "ssc"
+    },
+    {
+      "title": "UKPSC PCS Prelims Result 2026: Download Merit List PDF at psc.uk.gov.in- Link Here Shortly",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOa211b2VRdzBrTmVfbjVwc1ZPUk9MYjFLb1dRN0FEeWNxXzZrQWNXUnVmdGdHZ0ZqSzdJWi0xSENiYl8tUWxsVVcxX0U2OVh2ZTRvYlI5MFlBNWF0am5oWUIxeW50N2x2SkJWWGtMeGZNT3ppOHJVUEN2cE4tZWw2eUNBbWFyN2NmMnlGU0NyaUlMQW9UZjVQeHNVbWtheEpWLWdPMFFoM3pZMGhrSDVod3pjTWRCXzBsb0FQNFZJNEpvd9IBwgFBVV95cUxOa211b2VRdzBrTmVfbjVwc1ZPUk9MYjFLb1dRN0FEeWNxXzZrQWNXUnVmdGdHZ0ZqSzdJWi0xSENiYl8tUWxsVVcxX0U2OVh2ZTRvYlI5MFlBNWF0am5oWUIxeW50N2x2SkJWWGtMeGZNT3ppOHJVUEN2cE4tZWw2eUNBbWFyN2NmMnlGU0NyaUlMQW9UZjVQeHNVbWtheEpWLWdPMFFoM3pZMGhrSDVod3pjTWRCXzBsb0FQNFZJNEpvdw?oc=5",
+      "source": "Jagran Josh",
+      "date": "2026-12-06T05:23:13.000Z",
+      "category": "upsc"
+    },
+    {
+      "title": "UPTET Eligibility Criteria 2026, Check Age Limit, Education Qualification",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCVHBzdkpVUmRCVktISkYteHVtVTNKVGNuX0tpc05PeWxlVThLQ3pNb0tfSHV0U1lzSVExZ3ZJX205clNfMm1jZVJmdFBvYjYxOERQWGs2eW8ta2MzZXBrMmpqWXh4dnROemtPeWJB?oc=5",
+      "source": "Adda247",
+      "date": "2026-12-06T04:33:18.000Z",
+      "category": "entrance"
+    },
+    {
+      "title": "CTET Exam Pattern 2026, Paper 1 and 2 Weightage, Marking Scheme and Duration",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yVUMzNWJZeWNLY2gtbnowcUxvRWEyQVFrNXBrdGVycTBrWFhDVU50YVZudENseVpiWnZmSjE0OGxyaHU0QzN0cDhlb2poRzFVLXZEcWZCNUdDOHJuenR5Z01PRUdRUjVzQ2JzT2g1Zw?oc=5",
+      "source": "Adda247",
+      "date": "2026-12-06T03:19:20.000Z",
+      "category": "entrance"
+    },
+    {
+      "title": "KEA Principal Exam Date 2026 Out for 247 Vacancies",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fQlJJR1kybkxvRmtQeFM1cTNuRmw5d0JjYW43a3VpaW9aM2F4WEVfc2hYam1KVWp6MVpUaExGNTN0TGw3QXA3UGNZekRPcm1lRjk1RkVCVGx2SGFMMFh0dzlBZXQ2ckZfTjk4bHl3bWg0UWdJbEh0aEFPaURzeHM?oc=5",
+      "source": "Adda247",
+      "date": "2026-12-06T01:18:59.000Z",
+      "category": "entrance"
     },
     {
       "title": "RBI Grade A Apply Online 2026, Online Application Link Active for 40 Posts, Last Date 24 December",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VRDFaUERCb0l5OVRWMEpuVlRwQjRHMXQyalFKZWJFT0J5U2gxVVNMVFNhVW1PbmxKRFlud0twMGRkTHJDWVJDWkJfM1p1UllZeUVCSGVDNVlnaTJwbE9MT3NfUDZhazNhTW9YTmtR?oc=5",
       "source": "Career Power",
-      "date": "2026-12-05T09:15:17.000Z",
+      "date": "2026-12-05T21:20:07.000Z",
       "category": "banking"
     },
     {
-      "title": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJR0ZZTXQtNzctX0c5ODRXU1hTN1RlMzRLMDJ3aXppZ1lBRG5PcDlTSlU5M09HeDdKSkFFdzJKd1FmXzVUR0tsdUJreWVnT3VkZExCWUxFbVJ5OGl0a0QtcTF2SmVZdnV2Y185ZEh5U1kwQ1pC?oc=5",
+      "title": "HPRCA PGT Notification 2026 Out for 2423 Posts, Last Date Today",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQTRJVUM2Z1hvMEI3dGVJVGtkMGM0dS1Idk1yX25VX2JQWWlPWmpXRVJZTEZoNDVjZTQxelBESnJvakVubVFZQ3VXYzBNYWRQSThCemMwakNaYjNDeDR4dmRjZVZPM3dYMktsdHVIOWVLY3dWMXY5aHVCYmVLX1JKZVBEZC0?oc=5",
       "source": "Adda247",
-      "date": "2026-12-05T09:13:16.000Z",
+      "date": "2026-12-05T17:11:06.000Z",
+      "category": "entrance"
+    },
+    {
+      "title": "HP Police Recruitment 2026",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83UlJZRE1yMFJWRWhKRi1TU2NiQkZhYVZUOVpzZmY3emtQdUhKbkJWSUlxMEFPakp5TUhQZUppZVQtSWp1Uk1PSW9Sc2hUUFlPbzE3amhBNzZzdEZTZnJPVmdPNURoUQ?oc=5",
+      "source": "jeevanutsahnews.in",
+      "date": "2026-12-05T14:57:54.000Z",
+      "category": "defence"
+    },
+    {
+      "title": "Crime Branch Jammu Files Chargesheet Against Three in Agniveer Recruitment Forgery Case",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxON2duRkRCbUZMYkhfZ21VbUVWRlI3eVpOSmR2NDBaWHdqbEVQUnNhbi1oVkxXR29fd1lWdWVsVVNybXhoWUxKN0hibHBHY3ZhMG1BQ1B0RDdsbEJpUlJyWGRvSmZKWGZianRIc2RyQUtWckRoTFl6WERkV3dSMjlSMndMeHk5YjRDNk9oY3dwZUJKZ28zbGxoSDJjS1J5Wm4tZnpMRXllNHBfRUFGZlJyMHFQNmJDQ05NeEUw?oc=5",
+      "source": "Kashmir Life",
+      "date": "2026-12-05T14:24:23.000Z",
+      "category": "defence"
+    },
+    {
+      "title": "SSC CHSL 2026 Expected Cut Off: Safe Score, RTI Data & Post-Wise Analysis",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VX1hSSUVrbF9rRE1PeW5kakZWOGpLVU1ta3BPbzlRMHlRbzV6cHdvcGpzUXlDd0o1cDdZX25tSVo0V1lZV3BxUWNKTjN6MldDRGFNWFAxMUZ1ZnZhckVRZGdXR1RwM2hzVXIw?oc=5",
+      "source": "PW",
+      "date": "2026-12-05T13:07:55.000Z",
       "category": "ssc"
+    },
+    {
+      "title": "RBI opens applications for 40 Grade A officer posts",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRWRWWFRKMktEcU1ROHRJMzNZWVUxQXh5OC1BTGR0X2JOWFFCejFGZ0RPSjJlZEpvcUwyc3owTmZfV21OLVhzbmhnbFhHQU9od09vTm5ZRlpEdTJPMkl3NHZfNnhHcVBJVi1IMm5xQWhqYTlDclpxUjA5aXY5a1pWYWtR?oc=5",
+      "source": "Hyderabad Mail",
+      "date": "2026-12-05T09:57:57.000Z",
+      "category": "banking"
+    },
+    {
+      "title": "Gujarat Police Recruitment 2026 Notification Out for 13152 LRD, PSI and Technical Posts",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91TWZBbTA4ZUJ4VjNXTE80YzRoOWp2eXl6MndndkZfbEN6NmtuVTkzNUxqSUN1SG1FcUJXNTNwWS1xVnhhbTdNRlZ2V0hzM21DN2RaT2p5VlJMcVJmbU1zS0RtYnBWZjloVUo3bFJWY2c?oc=5",
+      "source": "Career Power",
+      "date": "2026-12-05T09:04:03.000Z",
+      "category": "defence"
     },
     {
       "title": "Major General Rajiv Kapoor Reviews Preparations for Agniveer Recruitment Rally in Amritsar from December 7 to 17",
@@ -59,39 +150,11 @@
       "category": "defence"
     },
     {
-      "title": "RBI Grade A Notification 2026 Out for 40 Officer Vacancies, Check Eligibility",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyeWoybnZoRzVqekdKRnRib0pQdGRMR2JLTWhVRm5vOVYzQmF5NWhpVnIwbm9KUkFfSW9rdXk1eEx2VnMtZDJmYzRna2lBNXk4dzAybWRreXRGZWNDUWRaSklidXpnUGhsVEV0dWUtaw?oc=5",
-      "source": "Bankersadda",
-      "date": "2026-12-05T08:56:14.000Z",
-      "category": "banking"
-    },
-    {
-      "title": "Tamil Nadu TNEB Recruitment 2026, 20449+ Vacancies Across TNPDCL, TANTRANSCO, TNGECL, TNPGCL",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yalVvMlV0V2p5em1jVWROazVXNHNDM3VYVWJUdUZodkN4aFFWeHctRklVZzVjMkJBVWh4SElXOXNIUVhDY3I1XzdQMkVjSF9GSldjbGpkVzhkVldXbnFkOEZRcHh5b3BLV2IzcEhaS0tzNjBFM1E?oc=5",
-      "source": "Adda247",
-      "date": "2026-12-05T08:29:08.000Z",
-      "category": "defence"
-    },
-    {
-      "title": "JPSC CSE 2023 Cancellation Quashed by Jharkhand HC",
+      "title": "Jharkhand High Court Quashes Cancellation of JPSC Civil Services Exam 2023; Appointed Officers to Stay in Service",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX0Y3bldEMWVqNTZmeGQ0aWpBay0zbDByMFNET2FDWkdQVXdHMllGSXcwNWhhYXU3SWpzMkVUcy1FbHRkcGV4NWRGSTVSaUpQU01NVlJleUNpQl9GaG9kRjFMbnFRd292ak5RakFocFhuM3MzNW9XVEJOdEpWZmJDTHZ2bDNLSHVUb0VSaFNkOEpremo4SklR?oc=5",
       "source": "AglaSem News",
       "date": "2026-12-05T08:24:33.000Z",
       "category": "upsc"
-    },
-    {
-      "title": "UP Police SI Recruitment 2026 Notification Out For 1,668 SI & Platoon Commander Posts, Apply Online Starts",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0aTZ2TnFfR1o5bTJWSHo3SXVraDZQU0Y1ZjFRaDBSU2w0YW1SSFJvQ3RVRExnbVRqejVlVkxFZzc4TEMwT3NMNGN0QXdEczFtMnEtS0xUam1Rc243aXNUQWpkVFZkOGUwQ3c?oc=5",
-      "source": "Adda247",
-      "date": "2026-12-05T08:20:27.000Z",
-      "category": "defence"
-    },
-    {
-      "title": "RRB NTPC Graduate Application Status 2026 Out, Check Accepted or Rejected Status of CEN 06/2026",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSFEwNl9IaE5BZmpmNnJnQ1QxMWZYRWxQSkM3T1NSTjFmRTFmMzFUQTVTdW5fRlBPZDI5ZW5ZSlUwTFptWWtzdExpVU9rRVpKaTVRUnYtMWQ0aGppRzk2U0RfZ2pKUE9rMUVLbEtINE4tLTV5QkZBby1JOUxwOWhqb3kwU0RmeE5ZbVR3YnotSHQ?oc=5",
-      "source": "Adda247",
-      "date": "2026-12-05T08:11:57.000Z",
-      "category": "railway"
     },
     {
       "title": "UP Primary Teacher Recruitment 2026: Answer Key, Dates",
@@ -115,46 +178,11 @@
       "category": "banking"
     },
     {
-      "title": "Super TET Cut Off 2026, Check Expected and Previous Year Qualifying Marks",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOWjlPbDVFT2sybnVXWTJtODcxaS1RQmI4Mnd1UE12dHNXenY4TFhRaEZJU1JmdWF3ZjNfdWlXeGZmWGVVNHNhT3R0Wm01STkxcTYwTzdEOC1ac2d5UGhuQXNHajNTNlZYakMtbTR3?oc=5",
-      "source": "Adda247",
-      "date": "2026-12-05T06:54:38.000Z",
-      "category": "entrance"
-    },
-    {
       "title": "“Women cannot be denied Army jobs over Gender based vacancies,” Says Delhi High Court",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVEZFY01yeEpyU29maTRkOTNsbHp4XzRkZUxaTkVvTF9wdGQwM1MtbEoyRllEYV9GUDJsd3pRTHd3UTMtUzVvQ0VJUGtvSTJTa1lGNXpneWc1ZWVsZXhtV3dPR09tZjYxajA4akNqUzhSa0NGbkJKWlkyS3NNdVVoeWRWVkRrYVVYSElhQ3UxdkhGSlppbG9NLUFHSmg2V0lUM3o3d1RwQjVvQUJVUTBaaU9ibEpuemJ0VkN6aEhyMEwxRW5nTkN1ZWx4VUJiQTNTN2JuRVRMalk1Y29v?oc=5",
       "source": "Education Times",
       "date": "2026-12-05T05:27:00.000Z",
       "category": "defence"
-    },
-    {
-      "title": "CTET Exam Pattern 2026, Paper 1 and 2 Weightage, Marking Scheme and Duration",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yVUMzNWJZeWNLY2gtbnowcUxvRWEyQVFrNXBrdGVycTBrWFhDVU50YVZudENseVpiWnZmSjE0OGxyaHU0QzN0cDhlb2poRzFVLXZEcWZCNUdDOHJuenR5Z01PRUdRUjVzQ2JzT2g1Zw?oc=5",
-      "source": "Adda247",
-      "date": "2026-12-05T03:55:34.000Z",
-      "category": "entrance"
-    },
-    {
-      "title": "Odisha SSB Lab Assistant Recruitment 2026 Notification Out For 435 Posts, Correction Window Active",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVVl1RnVCY2hPTThRWDBqdjVDQlhlaWtseFRDMnVjc0V1WWRaNDY5MllUcVZiWERQbUx6U0lXRnFCMmFBdGtENWVxaWk5RmJxQVFZMHZhSXl2SzFlQjMtSFBlMC01OGR0ZFJhMnJ3R1ZLRmFIMXE2RDFZY1pyclBnZGpHYm9NQQ?oc=5",
-      "source": "Adda247",
-      "date": "2026-12-05T01:40:03.000Z",
-      "category": "ssc"
-    },
-    {
-      "title": "GATE 2027 Branch-Wise Exam Date and Shift Timings: Check Schedule",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQy1Ed0xTRXVmdGZCT09qRE1jMUs2VEFXZTk4V2Y5enhFOVhORC15cDNDczdXd1N6SE9MZENSRHMyM1ZSTTlXSVVpblIxOFR4UlZ1VTBiUFlyc05wVE9yM2pfSHN4Tm91dEFBbUdoWXl1c1ROSldyQkUyWmFEX1ZERnlodDRlT0dreXhvS1JlR1pfYWJxRldtVg?oc=5",
-      "source": "Careers360",
-      "date": "2026-12-05T00:10:00.000Z",
-      "category": "entrance"
-    },
-    {
-      "title": "NSPCL Field Engineer Recruitment 2026 Notification Out, Today is Last Day to Apply",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ00wNW9od3FLd2didVhhV0E5cWNEZWNRb2dvTmFtbGl4UURXc19zR28yUzZscHp4TG1yTExZUDdsNGhEUFgtY2w4ZlR3OUh3RGFxWmY2YWRYTUJ2UnVzQVZPaDlQX1FEWi1hZzQzVkIzdFFhN25iMTFwMTJqb3liTjJ1VEo?oc=5",
-      "source": "Adda247",
-      "date": "2026-12-04T18:57:48.000Z",
-      "category": "ssc"
     },
     {
       "title": "UPPSC Recruitment 2026 Notification Out For 25 Sports Officer & Programmer Posts, Apply Online",
@@ -164,34 +192,6 @@
       "category": "defence"
     },
     {
-      "title": "UPTET Eligibility Criteria 2026, Check Age Limit, Education Qualification",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCVHBzdkpVUmRCVktISkYteHVtVTNKVGNuX0tpc05PeWxlVThLQ3pNb0tfSHV0U1lzSVExZ3ZJX205clNfMm1jZVJmdFBvYjYxOERQWGs2eW8ta2MzZXBrMmpqWXh4dnROemtPeWJB?oc=5",
-      "source": "Adda247",
-      "date": "2026-12-04T17:40:04.000Z",
-      "category": "entrance"
-    },
-    {
-      "title": "51 from Meghalaya clear Agniveer tests",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5xRktJSDRZbVg5QjVNQlk4RFhjSm1ZblJrQzRBNkFwQzRtaUlYRVVNdzJ6TVRWMG5VSjRJR0JxQWxmd3FleVNGU2N6c3REYjBPV3hYZ1JmRHYxNW5VNURqdXBzSW42UGw0bHBFbHZpcWpIdw?oc=5",
-      "source": "Highland Post",
-      "date": "2026-12-04T16:15:55.000Z",
-      "category": "defence"
-    },
-    {
-      "title": "Gujarat Police Recruitment 2026 Notification Out for 13152 LRD, PSI and Technical Posts",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91TWZBbTA4ZUJ4VjNXTE80YzRoOWp2eXl6MndndkZfbEN6NmtuVTkzNUxqSUN1SG1FcUJXNTNwWS1xVnhhbTdNRlZ2V0hzM21DN2RaT2p5VlJMcVJmbU1zS0RtYnBWZjloVUo3bFJWY2c?oc=5",
-      "source": "Career Power",
-      "date": "2026-12-04T15:18:53.000Z",
-      "category": "defence"
-    },
-    {
-      "title": "SSC CPO Paper 2 Answer Key 2026 Out, Download Response Sheet",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBiVjR3NElKWmxJajFnaXgwZTQyV2N2S3pPZV9VdC10dVdTTkNNVzRPZGhRNEl5Qjd1OTFaallkaHJhTzJLMXUxNF8zcjM4OWpCQ1l4SnlUajJkdXp3R1AzWXF4NHZnZC1YRmdua1Rtd3RIMnFn?oc=5",
-      "source": "Adda247",
-      "date": "2026-12-04T12:44:28.000Z",
-      "category": "ssc"
-    },
-    {
       "title": "UKSSSC Recruitment 2026: Apply Online for 293 Graduate Level Group C Posts",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTFd2dFhkVTVpX0J6YVFfSExsU1FZeU82dDdwd2ZtVHY3d3hPQk5Tb1VyTUdOVHFyRnI4cGRmeG9rbWJWYlNZMmRvUzFyb254bU1JVDZKS3MxTjJwQzB2dEtJOWRraUtsb3hUYXVzMUNjYWgwUVhmWjlyQkhOZUQ4R1NLNV9ldw?oc=5",
       "source": "PW",
@@ -199,10 +199,24 @@
       "category": "ssc"
     },
     {
+      "title": "UKSSSC Constable Recruitment 2026 – Apply Online for 1694 Fireman, Forest Guard and More Posts",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdGxqc1FPZmhkUjVvVzMtVVg3Rm5KOVZESXk2d3hGc3pUVFB6RWlHS1VFdi1ySWlLMVByalZzcmg0d1YtaGtLUlEzNWdlMHk4MUtqZ1JHNkpQVGFmQ0FENGJ6MDQwTXZUdlN6aEwtbmNheXUwajZXZ0V1b3NpZE9ra2VDSWlZeG1qaU9tNkRxUS1YTzhKSW0wU0lhLU9jOHJXaUhheElwOA?oc=5",
+      "source": "FreeJobAlert.Com",
+      "date": "2026-12-04T12:16:38.000Z",
+      "category": "defence"
+    },
+    {
       "title": "SSC CGL 2026 Tier 1 Result Soon at ssc.gov.in; Check How to Download Merit List PDF",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZndNZ0JFaVpVVUVzMU01X2JQSXdDZHlrS21kVG1LVHZOdGFlVkVCY01lcTM2bTFtSTFVNjc2WVZRcDdvT0FTRnBUNnBFM2IwaVU2ME11STNPU0xINnNwQlZ2UGVFdHEwaEJrSmJHc2lDRVZacUhXNllRM3FMTTNIV1dDNHdwVGpNQnpCQ3pXM1htejY2WTFtR1J5YUhabzg4LUx4UHlDOWowVTdPSFZDd3hBUHdkVEZuLXJPOF94dXg4czQ4M3d2TkVMek9oTXp5WUVoLVdn?oc=5",
       "source": "Shiksha.com",
       "date": "2026-12-04T11:55:59.000Z",
+      "category": "ssc"
+    },
+    {
+      "title": "SSC CHSL Tier 1 Admit Card 2026 Released, Download Hall Ticket",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbTlJYnhqYkZDb25GVmI5NmZFMVAwZlY0ampfWnJaVHc5empnN1JOMEFLLURINldjT0g4VzRVSGZ4cnRCc19xLWxvSVRNRExOMWFaSmE1QzkyLUhxN0ZJcmlnalg5QjQ5bEVIWHNiYlBIX1BBczBNNzdGcTdlRlUwWkFqdlNsdkNyT0ZUMm92WC1yUW5UdTNISk5MNU5KVno5UkMxTHFCTnc4ZUZFUUt2dXlyclpRZzY4bEtWLXVPLWpvQQ?oc=5",
+      "source": "Sakshi Education",
+      "date": "2026-12-04T11:39:40.000Z",
       "category": "ssc"
     },
     {
@@ -228,7 +242,7 @@
     },
     {
       "title": "51 candidates from Meghalaya clear Agniveer recruitment 2026, to join Army this month",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeE5JNlJfT200cXJXSjJHZkprbExxMFJEU3ZCbXgyN05xSno5aklJdml1ZnI1R01Nd1VmUzRONktoNDQ3YWRPS25hYWRWcHoxTC1BcmZOQ09qcTNGNVctWG5HNUp0bU5tcm9odnNIRmFuN25HdkU1bzhmeDBCelpDdlBNeFpERVNjcUNkbDluekk4V2FqbjJreUtpQ1ZuQzd5OEJGdnpTNUNGRTItZUZFdmxzaGt2QjVWeHhGZnR6TUN4Y1FRV0tuSEZFNF9rcHBia2lN0gHYAUFVX3lxTE5DNFRya3NLUDlmVDJEdDZicThuLV91ckFkYklCYzVIZ1ZjTU1Icm92TWFjVmJBQXNyNHRWUm13R1AtM24tUjM5ZHRhdV95b3RxWjRBYS0wNFdWMmw2Q0ZCeEhtMFNvbGNqUlR2UklnVmUyOC1EdDhNVEJRNkdEa21GZEFVVllLckJoSDhvWHlULWNFVXJZZFBGR3d1SVhjakZ2VV9RRXJTaU8tSlBkMWtkX096S0tYeDNpa2NNMjhJRXJlamI3aVl3SkllNndBMHYyajFnNXBJOA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNY25IT1pCa3FzVFJibV9KT0hxak1Nc2NndE1wdGlYT0hTNVE4dEdpNlhNVmpETzUwTUMxQ0FqR0hXSGNwTzNKM3NtQ2JuTkpDV09RX09Ja3hYbXRubFprQkNyZUZPVzBRbk5JNkEySFh5bGc0VnlLWEZ4OV9YY2Y3UGZHc1J4dVdFV3hwQ0c5b3QxSTl2cFl5cnF4ZHNxazhKNXA5Qk1tYkpPdnVxenFnWUo1d0Y3NFdwMUtGRkYwOUVhWVdRaFNaTFotbVlZQUJ3M2VYRVNVUDVTOExYS3piZ9IB5gFBVV95cUxNVU0wSGpSakY4LVNXdm5lWmhFeW85RXZfVjVwdVRJZGFBM0piSnVzWnNDNkg0TWRWOEJfelVXU2VzVGNwVGpkYTFNOXd2bGJRaWlUanRkTFEtVHlvY1JjWl8zYW1XV0l0Ym95Ui1lYXFPYXJ2TnNYTWJmV25ZMUVLYUZseTRDR1dCV044UXhnV0VHWmRlZlRMSzZ5NGlIMENfMkFQRUw1OUhjUnhmN3ZvUUVaRV9YdHo0aXdzbHVxajNvbFhhdEQxQktydGt1cUxiSlQyUEpFMTB2eFgxWjVveVRvRHNBZw?oc=5",
       "source": "India Today NE",
       "date": "2026-12-04T11:21:42.000Z",
       "category": "defence"
@@ -246,13 +260,6 @@
       "source": "Shiksha.com",
       "date": "2026-12-04T10:49:26.000Z",
       "category": "entrance"
-    },
-    {
-      "title": "J&K Bank Apprentice Recruitment 2026 Out for 614 Vacancies, Apply Online, Check Eligibility, Stipend and Last Date",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1KcUttcG1fWEhxQm1sdGhpaWFzdk9WQzRIaTNCR3VEbnpaVkJSWXJjSFNueEMxYzczbEVIZW13QTZUY3dtb3ZKWUJzZkRhSERENi1wclFfR3lpUi1KWDB4X19JNFlfMHJKcW9pamRNWjROaWt2Vk40?oc=5",
-      "source": "Bankersadda",
-      "date": "2026-12-04T10:39:24.000Z",
-      "category": "banking"
     },
     {
       "title": "RBI Grade A Officer Recruitment 2026 Notification Out, Apply Online",
@@ -273,7 +280,7 @@
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYmplZDc4M0NmYXk4dW42VlN5dlRzWmJGc0hKRVo3MGZobEQtSFpNWmhNV2p4dm5UVDdncE1lMUR0WVVxWkE2WjdveWl3Z2YyUnNxYVd5TXFuZmZJVXl0eFhiNmxmb2RIRnVIaXktOUxFWlplNUhKdEY2cFQ2U1RSbGY4emVuNXB3SFg4ejBpTGw0b0lZaFRV?oc=5",
       "source": "FreeJobAlert.Com",
       "date": "2026-12-04T10:16:45.000Z",
-      "category": "general"
+      "category": "defence"
     },
     {
       "title": "SSC CHSL Admit Card 2026 Released: Download Tier 1 Hall Ticket at ssc.gov.in",
@@ -281,6 +288,13 @@
       "source": "PW",
       "date": "2026-12-04T10:04:26.000Z",
       "category": "ssc"
+    },
+    {
+      "title": "UPSC Revamps Official Website With AI Translation in 22 Languages",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaEpTYUE2QUN2TEc0WkoyUlN0LWxyZzFQWXFQSWRCWHVUamN3dGdjN3p0elpxcDR1SjhTR2NJTGZVMVY5bU1xZTlnUnM3UHZkWW5WQzVQeGV4OEktNDRYMl8wZ2c5V3RWZ2hqQmdiZzBGQk1CSVNDX2VLV25SZEZRZE5FMFhDdGd6REREdk1uMVdfWXVVaHMzSWI3REUxVVBHZF81U3pBUFFmZjNxQTlPNDc1VkxMNDQ?oc=5",
+      "source": "Sakshi Education",
+      "date": "2026-12-04T09:47:10.000Z",
+      "category": "upsc"
     },
     {
       "title": "RBI Grade A Notification 2026 Released: Check Exam Date",
@@ -325,10 +339,38 @@
       "category": "banking"
     },
     {
-      "title": "IBPS RRB Clerk Prelims 2026: Exam Date, Pattern & Result",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNkxPdzJwRlpxWTRfcDlKM0xIZjNzUzliZkRqcHhDb1h3eXBDb3JTYUFlRllBWEFMMkJBaVd5Tm1BMkE3ajF1bVNzcENrRnBVRnBMTGpXVTVVSU13T2hOM1haSkVTZWxESFZYcEVMVzM4bDhTSHlYME03dDlOWG5lVXpxaw?oc=5",
-      "source": "PW",
-      "date": "2026-12-04T08:07:46.000Z",
+      "title": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJR0ZZTXQtNzctX0c5ODRXU1hTN1RlMzRLMDJ3aXppZ1lBRG5PcDlTSlU5M09HeDdKSkFFdzJKd1FmXzVUR0tsdUJreWVnT3VkZExCWUxFbVJ5OGl0a0QtcTF2SmVZdnV2Y185ZEh5U1kwQ1pC?oc=5",
+      "source": "Adda247",
+      "date": "2026-12-04T08:00:00.000Z",
+      "category": "ssc"
+    },
+    {
+      "title": "SSC Selection Post Phase 14 Result 2026, Merit List Result PDFs at ssc.gov.in",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uX3MyS0dIaXJjMjZVcUcyNkFudW9ZcV9RRWJZZXBCTS1oZEVWVzZKRjR4Z0lzTF9tc3EweGd5aktkYXZzb0RVbFdLbms1Q1FCUENWZG0zcmpsWGh6NXVLaHdCNVJ6YW1t?oc=5",
+      "source": "Career Power",
+      "date": "2026-12-04T08:00:00.000Z",
+      "category": "ssc"
+    },
+    {
+      "title": "RRB NTPC Graduate Exam Date 2026 Out, Check Official Schedule and Shifts",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GN2c4N1VvM1pnNjRIOTBBYXFfSGtaSUtiZVZ1clZvSm1BcFc1dlRYaFpEajB1ekFBRlNOR1IyaDh0THFjSl9jZ0tTVDQtNWNFXy1wbzl6OTZZMnRtdWZ1Q0xCSUkxc0d2N0V5MA?oc=5",
+      "source": "Adda247",
+      "date": "2026-12-04T08:00:00.000Z",
+      "category": "railway"
+    },
+    {
+      "title": "JK Bank Apprentice Recruitment 2026: Notification OUT For 614 Posts, Download PDF",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxN3NvSDl4cGxzUlUxMkpxREdXM1IwNE0wTE0yblhhNUZQNm95UDhyTTEzdWhodnVNbmVRVmJvMlRMbFVfbTZYbnBOTjBDUFVVdHZkb0pVdXlaQi1CSDZSRC1YXzFpa3NwQ1ZReG9odw?oc=5",
+      "source": "Career Power",
+      "date": "2026-12-04T08:00:00.000Z",
+      "category": "banking"
+    },
+    {
+      "title": "RBI Grade A Notification 2026 Out for 40 Officer Vacancies, Check Eligibility",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyeWoybnZoRzVqekdKRnRib0pQdGRMR2JLTWhVRm5vOVYzQmF5NWhpVnIwbm9KUkFfSW9rdXk1eEx2VnMtZDJmYzRna2lBNXk4dzAybWRreXRGZWNDUWRaSklidXpnUGhsVEV0dWUtaw?oc=5",
+      "source": "Bankersadda",
+      "date": "2026-12-04T08:00:00.000Z",
       "category": "banking"
     },
     {
@@ -344,20 +386,6 @@
       "source": "Shiksha.com",
       "date": "2026-12-04T07:45:29.000Z",
       "category": "entrance"
-    },
-    {
-      "title": "What Is Testwill and How It Helps SSC and Railway Aspirants",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQU1heFFINEZFXzhYeW05RFhYZlRFNTg1RjVlV2p4bjNaYzh3ZC0wYmkzMVl0WjdEZC01UjBydHRSTTYyQ3Y0NkY5NFJMencyd25WRjB5SWhJcFZBTHUwNEpMVkQ4c1JPZGlVU3NCM3JDV2NtV1lTVzV0YzdTTEFpdlN1cXV2d18teTNqaFFRSEJTc0tmZlprUEltTVQyV0RKeFJveXp3?oc=5",
-      "source": "www.indiagazette.com",
-      "date": "2026-12-04T07:43:00.000Z",
-      "category": "ssc"
-    },
-    {
-      "title": "SSC CHSL admit card 2026 released; check exam centre, reporting time and download steps here",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOLTZSQmJOZktuWHZoYlFvbXhfTG52d3lpdkEtX2pZUzQ0UFRsbXBLVXhKRXJ5RE56ZTlqRDk3OGdWWnNwYThaMFc4OVpCUU9vLVgwRFl6YWZKcHJSWW51YjNRTm9UWUlBcDJkWkctRjJfdU5iWG04c0tFZTROREc0NDhEYTJJZkxHc0d3UGNPTnJFUXZMekU0U2ZSSjg5QTJVNl9xclhta2NMZktKTUdabUxXeDFRUWhGbURlVmVwTWQtWFM0Q0g5RFVrZGhyNzlzcEt1dFNqUkRUcGM?oc=5",
-      "source": "India Today",
-      "date": "2026-12-04T07:34:40.000Z",
-      "category": "ssc"
     },
     {
       "title": "SSC CHSL Tier 1 Admit Card 2026 Released for December Exams; Check Download Steps",
@@ -388,13 +416,6 @@
       "category": "entrance"
     },
     {
-      "title": "SSC MTS 2025 Final Vacancy OUT, Check Post-Wise & Category-Wise Vacancies",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLT3pnZVNpUzVkS1BnUkljZEVURnRwNHByZG04WFlYN2F0TEtSLUtpMFRubnJnXzRhUmtsTXRRbnI0alBhM3Y1NzVWbXBXc3R4MWxobVcyR2lKOEdDUnU2QnJkbTNXQktrc21Uag?oc=5",
-      "source": "PW",
-      "date": "2026-12-04T06:49:27.000Z",
-      "category": "ssc"
-    },
-    {
       "title": "RBI Grade A Syllabus 2026 and Exam Pattern PDF - Subject-Wise Topics",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcU05aDFmVzRxbjNZSENNek1lVlhBRTFjYlpPZGZUOVhJb1MyWFFMR2FNOHFJMkxhOEVOSm1abnNYUUNwWTVfUFFNUjBfY3dJWTNwSF9PLVNpbTgtVGNoZlItcDBuRU5sVVVwalZ4cklIUVhNZVFDQjlDN3BEWUhWenFFdUJSaHZFazM0?oc=5",
       "source": "FreeJobAlert.Com",
@@ -402,11 +423,11 @@
       "category": "banking"
     },
     {
-      "title": "Gujarat NEET PG 2026 Round 3 Schedule Revised; PIN Purchase & Registration Last Date Extended",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdGFoSmk0blU2S0VMUU1ra0NaTUFjNHpYdzRTZzVOUlBtU2ljMWxCOFg5cTMtamhxbGVpNDczVVlnNmFlWmlIWmpJdXE1ellQMWFpM1NHOTVXVW9zVnhRM0ROUW13NkNKc2FFUjZPQzdVSUlfNmV0bXB4bUY0TUdFd1Q4QU9CUVpBVllTTTJ5aFY2YmE5RXhfUHBna1BrTy1MaWR4NmdzMWRlLTZqOGFWNHVCYVZ2MDI1a3R4RTdFbEYzZDFRSEZpY1A2dnBsMF9qa3dBdnNXTTRXS01rb3hOR1RTR3MyUHJqMHIwNWtxNA?oc=5",
-      "source": "Shiksha.com",
-      "date": "2026-12-04T06:24:39.000Z",
-      "category": "entrance"
+      "title": "UKSSSC Assistant Accountant Exam Date 2026 Out, Check Exam Schedule & Important Dates",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTWQzV0VfbHJMOVpMQ1hMb2pINXhUZ1Rxc09jVWxMM09ERm9rUVFVQmxhX2pNSHhEZW9QeC11Zkh2M2ZXcTB2N3ZRTE5jcHRPRXlORGVSb1hwVU1LbzExTUVsM0dWa1l0ald4U3VWWURQUDlCWm1uVkxhUDF1RmFELWFfbG1XMFE?oc=5",
+      "source": "Adda247",
+      "date": "2026-12-04T06:33:32.000Z",
+      "category": "ssc"
     },
     {
       "title": "RBI Recruitment 2026 Notification (Out), Apply Online for 40 Grade A Officer Posts",
@@ -416,11 +437,11 @@
       "category": "banking"
     },
     {
-      "title": "RRB NTPC Graduate City Intimation Slip 2026 Release Date",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUlZqcVBVTkJMS2tJck5Cam5wclpzLXJiRkFyN3pCWVp6Y2lfRkdxTmt5cTZoWW5jV0JJRWNHRG9qcTU5X2xsNF9ObWVGZzd4VUttR0U2c21BcHczV2sySDFpaGVuOHdfc0Fkc3ZlZDh6eXU4dlNUQUc5QmQzazJNTzE4YzUxQlJPOThKeWVISEMzSHZY?oc=5",
-      "source": "PW",
-      "date": "2026-12-04T06:00:13.000Z",
-      "category": "railway"
+      "title": "RBI Grade A Notification 2026 OUT for General Officer Posts; Check Eligibility & Other Details Here",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNLVlvZ2MyZGZxcUlwS1RRZEV6dHBsNEh1WTVwdVN2NkxPOW9naUJTcE42aEtvVU5VWko2b09MUlJVX3AtSlAyek1XSDFZcFRzOVBfVGdrOHN3RmhTZGpxb2hrczlhVV9Mc2I2c0RkU3hLdDlxTmdzRHJtY2xhNmVIZi15akhhRmNtWHRVZXZYdVVrQ1JkNzRvUHg5TGptOUVDaV84S29KblJqeVZ1MWZSNTVkZmxhc2ozeXVGZU1CYVhreUN3bjd2Qm5pSE9kcThvVmY3U21XeWxBczFBY1JPcNIB5wFBVV95cUxNTlVDQ0R4dFBwZnFEOTQ0Q0tUMTFnR0FqdkI2Y0wtM2hFSy1JanhLeDFuMjFCS1FPQzh2T1Juckw0OVZoTUpZY3laaWpabXZoU2hnd1NaUjFLb1VQd3JuZjZIVmd5cWtHR0tEUFViR1FYcXA3NnVlTXRfTEFqVTZTTkEyT0JHV3FZbWJBdmNYSG56eTBPTjZfS0taSFppUTJJQUR6YXB5ckRHbW5DbGs3UjA3OGM3Nkx4MjN5WXg0UWVmcXJQMFNoWHFkbi1Ob1FVTHdMQUJnRlotdFBrSEdPc201Mk8wOHM?oc=5",
+      "source": "Jagran Josh",
+      "date": "2026-12-04T06:12:00.000Z",
+      "category": "banking"
     },
     {
       "title": "RBI Grade A Notification 2026 Out: 40 Officer Posts, Apply by December 24; Online Exam on January 18",
@@ -465,18 +486,18 @@
       "category": "banking"
     },
     {
-      "title": "UPSC NDA 2027 Notification Released: 394 Vacancies, Eligibility and How to Apply",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTklkZjhPelFnMnN5c3dhMW9HSHVBblpFSU9tTWpJZTd2R085U1A1czFQSGVHWkQ2SHdqS0RRQUk2SDNNazV5UTA5SGEyaXZta2x3YUI1MHg2ZzRyTngzNFBCelZOQXdDb1MzMmxrb2F3ZnlQNk5NOGlBWVhqS2JScTVIS09IbFNsSlIycWhRTUZFSm5hcEtrTV9iOWdFaWpXN2FpX212RW1TLUMwRFJwSV84QjFwMVpITXFkTFF3?oc=5",
-      "source": "Sakshi Post",
-      "date": "2026-12-04T03:01:46.000Z",
-      "category": "railway"
+      "title": "NTA Invigilator Recruitment 2026 – Apply Online",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQWlCc3dZSThDaFNsaGprQ0dCeklGRVM2UUpyZXpEMVJPV2tmNmtLOGttMEdTVi0wMXIxQXdOenpadENoZ1VjaldLenE4RXgwSHNEdnpWS2xsMmVWMEJoejh5LTRvM3Q0UzJrVkFYdHlCVkhLZWhyRk5OMWRSMVVvclo0VVU?oc=5",
+      "source": "FreeJobAlert.Com",
+      "date": "2026-12-03T14:20:16.000Z",
+      "category": "general"
     },
     {
-      "title": "CDS 1 Eligibility Criteria 2027: Check Age Limit, Qualifications and Other Details Here",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNDhQWktTdndlTFFPcFFwbENSbHZlYUdHN09seTFhM0xkTUJ2QnEtQkZWQWFNOTRFeEFJa3V1cUtuY3JUcGs5ajVhalZSbGxXMTlLWTlBZDQxTkszRm1aa1ZqcV9wRURoTUFvbTVSOWljUEhrbTBLZGtsYVh6LXRQYkZPc0FNYkVXNGZXb1VCdHYxSkh5OEQ1M0pFem9TVXNLUW5vcFQyZzltd0FZamxnUUlKcm9FU3QzTlJoem1FZDl0T3lIdVlXY0NMaExzZE1QaG5uTWZn0gHWAUFVX3lxTE80OFBaS1N2d2VMUU9wUXBsQ1JsdmVhR0c3T2x5MWEzTGRNQnZCcS1CRlZBYU05NEV4QUlrdXVxS25jclRwazlqNWFqVlJsbFcxOUtZOUFkNDFOSzNGbVprVmpxX3BFRGhNQW9tNVI5aWNQSGttMEtka2xhWHotdFBiRk9zQU1iRVc0ZldvVUJ0djFKSHk4RDUzSkV6b1NVc0tRbm9wVDJnOW13QVlqbGdRSUpyb0VTdDNOUmh6bUVkOXRPeUh1WVdjQ0xoTHNkTVBobm5NZmc?oc=5",
+      "title": "NDA 1 Eligibility Criteria 2027: Check Age Limit, Qualification, Nationality & Physical Standards",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNU2VjTlBGOE5WY0dTbmZwb1hkUm44SjJCT2xmdFBLM3IySy1qRHhWdkszY0FoRjVHdTdSNGdZYjRaWktBZ0pTRmkyRHo3Q1Z2YjBZUGN4TkN0Vkg4ZnpVR2ZlMVg0MmJ2OFFiLVRUSEkxR1FtZlhXUm90dFNiQmhZNnhSMW1Lby16YmVGTDYzd1lVdmdiVWVGamVadXpYa1BRZXZNTERFQm9OLXJodjcwSDQzVXB6bzRkZ3RLb3V2Rzgtc3RSVUcwUWxrbUd3b2FpWUxkQ3lQRnPSAd8BQVVfeXFMTnU4YzFlaEIwNWpTVUFIaW5iZXBYUk1yWUZ0YlpDVWJpRkZGbDh0WEU0aTNteXBkTUp6eDAxNUYwZmZyT29OYlZHT1h3QVNoX1FvWV95SlVickZRR1ZMOTdGR3VSaEdFbjFlNnRDY3hfdzJUYV9jcTcwLVVjVTUtN2FaY0phMklEOUVzZFhfUFZmbFV0VzdGZHhwYWJWMmFIRU1tb1lMbjNJYkYtbE1XdmpYdUpZZVBzUjh2NUpvbExoV2VyVU82Qmx0eklvNmpRc2Z4R3Y1Ti1zTkpHblpabw?oc=5",
       "source": "Jagran Josh",
-      "date": "2026-12-03T17:17:22.000Z",
-      "category": "upsc"
+      "date": "2026-12-03T13:49:45.000Z",
+      "category": "defence"
     },
     {
       "title": "UKSSSC Assistant Accountant Exam Date 2026 (OUT): Check Official Exam Schedule and Admit Card Details Here",
@@ -484,27 +505,6 @@
       "source": "Jagran Josh",
       "date": "2026-12-03T13:49:26.000Z",
       "category": "ssc"
-    },
-    {
-      "title": "RRB NTPC 2026 | संकल्प Crash Course शुरू! | RRB NTPC Classes 2026 | RRB NTPC Batch 2026",
-      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBpS3VXWEVHdXVzZDZiRzZ6MXQwMW00ZDhJN0NNaFprWkRoNlZGLVJYSXVoQ0pRb3ZzTVpSd193TVBXZw?oc=5",
-      "source": "YouTube",
-      "date": "2026-12-03T13:45:47.000Z",
-      "category": "railway"
-    },
-    {
-      "title": "UP PGT Exam City Slip 2026 released at upessc.up.gov.in, check details",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcWlfcG5sckFTY2p1dzRqSmllWm9SQkpFbHlHRlp1Sk04TEU5OHBaOUtFXzhyS2Q5RHF2bllIMHp4enJWakU5VFJTamRLbF9Gd25xNHNNR0R0MVBGNDNsdnRqMVRKdU9ILUVkSzNYSzMtQURoV2pGRlVrdDVtSUt1dzRUSzV6TE8zaE5odFZGQ0lMNDcwMnJ6Um9LcTZMOXM3ektMWWxENkFjN3NjWFhoSV80S0gxRElhSUhYN0JnelpwUERDMmJKOUpRTlJBV3YySTBfUXBydjYyZTTSAeABQVVfeXFMTjNiNDNWTGZ0ZlotZUo5d2xySXktRkk5TWE5RG5FU1kydXFDZTBqX0hUZ2E4eWhqZWxnN18zNUpWdmRFQkxqd21qWlRzMXRsYWJLTU1JQm00aEN3eGFhbGkwQkZzOXhRM3NhU1hxd1hrMmpNR0ZFa1ViY09aVEI4WWNpTU1TWW1qVlFsTEhDQk55TzFUYklKYkZsX3VqZVZRUDFYVmVjZkMzekFFU1ppa2NvMnFfeTlsQXNXa1A1YzNpc3Ridy02OXRBME90UUViLVNxZ2RMUzJHNk9fdHBEUEE?oc=5",
-      "source": "Business Standard",
-      "date": "2026-12-03T12:10:13.000Z",
-      "category": "upsc"
-    },
-    {
-      "title": "Will NTA Reopen JEE Main 2027 Session 1 Registration Window for 1.77 Lakh Candidates?",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZGoyeTVEV3BGaWlUYTdaSUdCUktlOUFER3k4LWlFcjVyd3dsYjJKYS0zRm9VdW1mSjd1TUNJRUtFU2dOQzV3eFdBLXlwQzRZYmpmWVlQY1VaRTNIOHRPblNvUUVjNWxJc1BpN3piMno4VVRfOG82ZWNhNTBodEUwcGktR2Y2SmlQQ2xkcm92aFluUDc5a3NmbVVIYV9ZTnhLWGphNEJTeVQ2V1BvX20xLTZuSGZ2Vi1HMS1BZElacURvaFdGMG8ybGZnOE1TdHdfamVZblhR?oc=5",
-      "source": "Shiksha.com",
-      "date": "2026-12-03T11:54:55.000Z",
-      "category": "entrance"
     }
   ]
 }
